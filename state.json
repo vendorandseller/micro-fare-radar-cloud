@@ -1,5 +1,6 @@
 {
-  "attempts": 4,
+  "attempts": 6,
+  "dfw_fallback_half": 0,
   "month": "2026-12",
-  "next_window": 2
+  "next_window": 3
 }
