@@ -1,12 +1,12 @@
 {
   "airline_details_available": false,
   "currency": "USD",
-  "generated_at_utc": "2026-12-16T22:21:26.534996+00:00",
+  "generated_at_utc": "2026-12-16T22:23:05.625249+00:00",
   "max_stops": 1,
   "one_way": true,
   "routes": {
     "AUS": {
-      "checked_at_utc": "2026-12-16T22:21:25.466129+00:00",
+      "checked_at_utc": "2026-12-16T22:23:03.240340+00:00",
       "destination": "CDG",
       "fares": [
         {
@@ -367,6 +367,366 @@
           "date": "2027-02-14",
           "price_usd": 299,
           "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-15",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-16",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-17",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-18",
+          "price_usd": 508,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-19",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-20",
+          "price_usd": 393,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-21",
+          "price_usd": 601,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-22",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-23",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-24",
+          "price_usd": 333,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-25",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-26",
+          "price_usd": 333,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-27",
+          "price_usd": 333,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-02-28",
+          "price_usd": 333,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-01",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-02",
+          "price_usd": 299,
+          "provider_low_price": true,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-03",
+          "price_usd": 333,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-04",
+          "price_usd": 393,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-05",
+          "price_usd": 473,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-06",
+          "price_usd": 413,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-07",
+          "price_usd": 721,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-08",
+          "price_usd": 379,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-09",
+          "price_usd": 379,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-10",
+          "price_usd": 721,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-11",
+          "price_usd": 413,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-12",
+          "price_usd": 548,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-13",
+          "price_usd": 764,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-14",
+          "price_usd": 721,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-15",
+          "price_usd": 721,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-16",
+          "price_usd": 379,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-17",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-18",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-19",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-20",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-21",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-22",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-23",
+          "price_usd": 379,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-24",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-25",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-26",
+          "price_usd": 548,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-27",
+          "price_usd": 379,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-28",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-29",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-30",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-03-31",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-01",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-02",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-03",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-04",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-05",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-06",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-07",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-08",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-09",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-10",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-11",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-12",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-13",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-14",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-04-15",
+          "price_usd": 497,
+          "provider_low_price": false,
           "verified_itinerary": false
         }
       ]
