@@ -1,6 +1,8 @@
 {
-  "attempts": 6,
-  "dfw_fallback_half": 0,
+  "attempts": 9,
+  "dfw_fallback_half": 1,
   "month": "2026-12",
-  "next_window": 3
+  "next_window": 4,
+  "run_count": 1,
+  "verification_attempts": {}
 }
