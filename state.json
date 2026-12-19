@@ -1,9 +1,9 @@
 {
-  "attempts": 24,
+  "attempts": 26,
   "dfw_fallback_half": 1,
   "month": "2026-12",
-  "next_window": 3,
-  "run_count": 6,
+  "next_window": 4,
+  "run_count": 7,
   "verification_attempts": {
     "AUS|2027-01-15": "2026-12-18T23:02:03.639850+00:00",
     "AUS|2027-01-22": "2026-12-17T23:00:59.186661+00:00"
