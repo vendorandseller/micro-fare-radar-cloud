@@ -1,12 +1,12 @@
 {
   "airline_details_available": true,
   "currency": "USD",
-  "generated_at_utc": "2026-12-25T15:06:39.435361+00:00",
+  "generated_at_utc": "2026-12-25T23:31:48.410905+00:00",
   "max_stops": 1,
   "one_way": true,
   "routes": {
     "AUS": {
-      "checked_at_utc": "2026-12-25T15:06:38.436557+00:00",
+      "checked_at_utc": "2026-12-25T23:31:45.188722+00:00",
       "destination": "CDG",
       "fares": [
         {
@@ -186,10 +186,18 @@
           "verified_itinerary": false
         },
         {
+          "airline": "JetBlue",
+          "baggage_verified": false,
+          "booking_verified": false,
+          "connection": "BOS",
           "date": "2027-01-22",
+          "duration_minutes": 805,
           "price_usd": 339,
           "provider_low_price": true,
-          "verified_itinerary": false
+          "stops": 1,
+          "verified_at_utc": "2026-12-25T23:31:48.410822+00:00",
+          "verified_itinerary": true,
+          "verified_price_usd": 339
         },
         {
           "date": "2027-01-23",
@@ -1806,11 +1814,29 @@
           "price_usd": 437,
           "provider_low_price": false,
           "verified_itinerary": false
+        },
+        {
+          "date": "2027-10-19",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-10-20",
+          "price_usd": 437,
+          "provider_low_price": false,
+          "verified_itinerary": false
+        },
+        {
+          "date": "2027-10-21",
+          "price_usd": 497,
+          "provider_low_price": false,
+          "verified_itinerary": false
         }
       ]
     },
     "DFW": {
-      "checked_at_utc": "2026-12-25T15:06:39.434895+00:00",
+      "checked_at_utc": "2026-12-25T23:31:46.605672+00:00",
       "destination": "CDG",
       "fares": [
         {
