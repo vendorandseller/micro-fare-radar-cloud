@@ -1,20 +1,14 @@
 {
   "airline_details_available": true,
   "currency": "USD",
-  "generated_at_utc": "2026-12-26T22:59:12.507146+00:00",
+  "generated_at_utc": "2026-12-27T14:45:36.209638+00:00",
   "max_stops": 1,
   "one_way": true,
   "routes": {
     "AUS": {
-      "checked_at_utc": "2026-12-26T22:59:04.660741+00:00",
+      "checked_at_utc": "2026-12-27T14:45:35.233030+00:00",
       "destination": "CDG",
       "fares": [
-        {
-          "date": "2026-12-26",
-          "price_usd": 651,
-          "provider_low_price": false,
-          "verified_itinerary": false
-        },
         {
           "date": "2026-12-27",
           "price_usd": 601,
@@ -403,7 +397,7 @@
         },
         {
           "date": "2027-02-28",
-          "price_usd": 433,
+          "price_usd": 373,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -469,19 +463,19 @@
         },
         {
           "date": "2027-03-11",
-          "price_usd": 413,
+          "price_usd": 764,
           "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-03-12",
-          "price_usd": 548,
+          "price_usd": 832,
           "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-03-13",
-          "price_usd": 473,
+          "price_usd": 764,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -523,7 +517,7 @@
         },
         {
           "date": "2027-03-20",
-          "price_usd": 548,
+          "price_usd": 764,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -547,13 +541,13 @@
         },
         {
           "date": "2027-03-24",
-          "price_usd": 437,
+          "price_usd": 473,
           "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-03-25",
-          "price_usd": 497,
+          "price_usd": 764,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -649,7 +643,7 @@
         },
         {
           "date": "2027-04-10",
-          "price_usd": 437,
+          "price_usd": 497,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -734,19 +728,19 @@
         {
           "date": "2027-04-24",
           "price_usd": 437,
-          "provider_low_price": true,
+          "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-04-25",
           "price_usd": 437,
-          "provider_low_price": true,
+          "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-04-26",
           "price_usd": 437,
-          "provider_low_price": true,
+          "provider_low_price": false,
           "verified_itinerary": false
         },
         {
@@ -1814,15 +1808,9 @@
       ]
     },
     "DFW": {
-      "checked_at_utc": "2026-12-26T22:59:06.719250+00:00",
+      "checked_at_utc": "2026-12-27T14:45:36.208910+00:00",
       "destination": "CDG",
       "fares": [
-        {
-          "date": "2026-12-26",
-          "price_usd": 746,
-          "provider_low_price": false,
-          "verified_itinerary": false
-        },
         {
           "date": "2026-12-27",
           "price_usd": 722,
@@ -2275,7 +2263,7 @@
         },
         {
           "date": "2027-03-12",
-          "price_usd": 682,
+          "price_usd": 760,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -2347,19 +2335,19 @@
         },
         {
           "date": "2027-03-24",
-          "price_usd": 389,
-          "provider_low_price": true,
+          "price_usd": 642,
+          "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-03-25",
-          "price_usd": 448,
+          "price_usd": 642,
           "provider_low_price": false,
           "verified_itinerary": false
         },
         {
           "date": "2027-03-26",
-          "price_usd": 448,
+          "price_usd": 682,
           "provider_low_price": false,
           "verified_itinerary": false
         },
