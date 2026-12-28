@@ -1,20 +1,14 @@
 {
   "airline_details_available": true,
   "currency": "USD",
-  "generated_at_utc": "2026-12-27T23:12:12.936985+00:00",
+  "generated_at_utc": "2026-12-28T18:06:30.703021+00:00",
   "max_stops": 1,
   "one_way": true,
   "routes": {
     "AUS": {
-      "checked_at_utc": "2026-12-27T23:12:08.723101+00:00",
+      "checked_at_utc": "2026-12-28T18:06:28.996432+00:00",
       "destination": "CDG",
       "fares": [
-        {
-          "date": "2026-12-27",
-          "price_usd": 601,
-          "provider_low_price": false,
-          "verified_itinerary": false
-        },
         {
           "date": "2026-12-28",
           "price_usd": 601,
@@ -1365,7 +1359,7 @@
         },
         {
           "date": "2027-08-07",
-          "price_usd": 418,
+          "price_usd": 413,
           "provider_low_price": false,
           "verified_itinerary": false
         },
@@ -1822,15 +1816,9 @@
       ]
     },
     "DFW": {
-      "checked_at_utc": "2026-12-27T23:12:10.748932+00:00",
+      "checked_at_utc": "2026-12-28T18:06:30.702546+00:00",
       "destination": "CDG",
       "fares": [
-        {
-          "date": "2026-12-27",
-          "price_usd": 722,
-          "provider_low_price": false,
-          "verified_itinerary": false
-        },
         {
           "date": "2026-12-28",
           "price_usd": 722,
